@@ -32,7 +32,7 @@ data. So we built a small world where we *can*. We train visuomotor policies fro
 the data budget, expert, architecture and recipe fixed, and change **one thing**: the fraction
 `f` of *contrastive* scenes, meaning scenes demonstrated with several different instructions.
 
-## What we found
+## What we found.
 
 | Contrastive scenes `f` | 0 | 0.05 | 0.1 | 0.25 | 0.5 |
 |---|---|---|---|---|---|
