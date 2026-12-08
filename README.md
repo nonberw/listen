@@ -67,7 +67,7 @@ with confidence intervals and limitations are in the [paper](paper/main.pdf).
   main result was seen. See `git log`. The repository was published only after the experiments
   finished, so these timestamps come from the local git history and not from a public registry.
 - **Controlled.** 40 scene templates with color-balanced default targets, nested contrastive
-  sets, and exactly 1200 demonstrations per condition, sampled from one shared expert pool.
+  sets, and exactly 1200 demonstrations per condition, sampled from one shared expert pool
   `tests/test_design.py` pins all of this down.
 - **Policy.** A CNN with FiLM conditioning from a frozen MiniLM sentence encoder, ACT-style action
   chunking with temporal ensembling, and a 64x64 camera. The arm, IK and gripper come from the
