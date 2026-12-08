@@ -9,7 +9,7 @@
 [![Project page](https://img.shields.io/badge/project-page-1f6feb.svg)](https://nonberw.github.io/listen/)
 [![Pre-registered](https://img.shields.io/badge/pre--registered-prereg--39bf011-2ea44f.svg)](https://github.com/nonberw/listen/blob/prereg-39bf011/PREREGISTRATION.md)
 
-**A controlled, pre-registered study of why language-conditioned robot policies ignore their instructions.**
+**A controlled, pre-registered study of why language-conditioned robot policies ignore their instructions**
 
 [Paper (PDF)](paper/main.pdf) · [Project page](https://nonberw.github.io/listen/) · [Pre-registration](PREREGISTRATION.md) · [Overview in Russian (PDF)](docs/listen_overview_ru.pdf)
 
