@@ -51,7 +51,7 @@ asking for a block that scene was never demonstrated with.
    scene's trained block, and misses.
 4. **With few scenes, the familiar VLA failure comes back.** In an exploratory experiment with 4
    scenes instead of 40, counterfactual grounding drops to **0%**, the shortcut rises to 17%, and
-   one contrastive scene out of four doesn't help.
+   one contrastive scene out of four doesn't help
 
 The upshot: language blindness depends on whether the scene is *easier to learn* than the
 language. The fix is contrastive data spread across **many** scenes. All the details, numbers
