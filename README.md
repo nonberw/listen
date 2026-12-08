@@ -22,7 +22,7 @@
 Vision-language-action (VLA) robot policies often ignore what you tell them. If you change the
 instruction but keep the scene, they do the task they were trained on in that scene. This has been
 shown repeatedly ([LIBERO-Plus](https://arxiv.org/abs/2510.13626),
-[LIBERO-PRO](https://arxiv.org/abs/2510.03827), [LIBERO-CF](https://arxiv.org/abs/2602.17659),
+[LIBERO-PRO](https://arxiv.org/abs/2510.03827), [LIBERO-CF](https://arxiv.org/abs/2602.17659)
 [Encoded but Not in Control](https://arxiv.org/abs/2610.06235)). The usual explanation is the
 data: each scene in a robot dataset comes with only one or a few tasks, so the image already
 tells the policy what to do.
