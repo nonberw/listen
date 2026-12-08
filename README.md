@@ -76,7 +76,7 @@ with confidence intervals and limitations are in the [paper](paper/main.pdf).
   Two-level bootstrap CIs, run-level tests with Holm correction, and the pre-registered logistic
   regression.
 - **Everything is reported**, including the hypotheses that failed (H1, E2) and the places where
-  the two statistical tests disagree.
+  the two statistical tests disagree
 
 ## Reproduce
 
