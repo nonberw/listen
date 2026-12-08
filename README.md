@@ -25,7 +25,7 @@ shown repeatedly ([LIBERO-Plus](https://arxiv.org/abs/2510.13626)
 [LIBERO-PRO](https://arxiv.org/abs/2510.03827), [LIBERO-CF](https://arxiv.org/abs/2602.17659)
 [Encoded but Not in Control](https://arxiv.org/abs/2610.06235)). The usual explanation is the
 data: each scene in a robot dataset comes with only one or a few tasks, so the image already
-tells the policy what to do.
+tells the policy what to do
 
 That explanation had not been tested causally, because nobody can retrain a big VLA on different
 data. So we built a small world where we *can*. We train visuomotor policies from scratch, hold
