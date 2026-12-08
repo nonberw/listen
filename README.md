@@ -17,7 +17,7 @@
 
 ---
 
-## The question
+## The question.
 
 Vision-language-action (VLA) robot policies often ignore what you tell them. If you change the
 instruction but keep the scene, they do the task they were trained on in that scene. This has been
