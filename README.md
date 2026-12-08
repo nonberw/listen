@@ -48,7 +48,7 @@ asking for a block that scene was never demonstrated with.
 3. **The policies hesitate rather than stubbornly doing the trained task.** Our first pre-registered
    hypothesis failed: the trained "shortcut" block was taken in only 1.4% of counterfactual
    episodes. Instead, the gripper descends about 5 cm from the instructed block, pulled toward the
-   scene's trained block, and misses.
+   scene's trained block, and misses
 4. **With few scenes, the familiar VLA failure comes back.** In an exploratory experiment with 4
    scenes instead of 40, counterfactual grounding drops to **0%**, the shortcut rises to 17%, and
    one contrastive scene out of four doesn't help
