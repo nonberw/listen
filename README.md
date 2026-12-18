@@ -15,6 +15,7 @@
 
 ![main result](results/grounding.png)
 
+
 ---
 
 ## The question.
