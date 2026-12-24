@@ -7,7 +7,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24041281.svg)](https://doi.org/10.5281/zenodo.24041281)
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/main.pdf)
 [![Project page](https://img.shields.io/badge/project-page-1f6feb.svg)](https://nonberw.github.io/listen/)
-[![Pre-registered](https://img.shields.io/badge/pre--registered-prereg--39bf011-2ea44f.svg)](https://github.com/nonberw/listen/blob/prereg-39bf011/PREREGISTRATION.md).
+[![Pre-registered](https://img.shields.io/badge/pre--registered-prereg--39bf011-2ea44f.svg)](https://github.com/nonberw/listen/blob/prereg-39bf011/PREREGISTRATION.md)
 
 
 
